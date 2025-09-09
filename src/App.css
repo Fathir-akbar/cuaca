@@ -1,0 +1,70 @@
+/* Background gradient full layar */
+.app {
+  min-height: 100vh;
+  width: 100vw;              /* pastikan full lebar */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* Center vertikal */
+  align-items: center;       /* Center horizontal */
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  font-family: Arial, sans-serif;
+  color: #fff;
+  padding: 20px;
+  box-sizing: border-box;
+  margin: 0;                 /* hilangkan margin bawaan */
+}
+
+/* Input box */
+.search {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search input {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  width: 100%;
+  max-width: 400px;
+  font-size: 16px;
+  outline: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Weather card */
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 25px 30px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  max-width: 400px;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.card .weather {
+  font-style: italic;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.card .temp {
+  font-size: 42px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  font-size: 14px;
+}
